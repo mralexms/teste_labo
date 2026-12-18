@@ -1,7 +1,7 @@
 #include <stdio.h>
 #define TAM 10
 
-int main(){
+int main(void){
 	float vet[TAM], menor_valor, maior_valor;
 
 	for(int i=0; i<TAM; i++)
